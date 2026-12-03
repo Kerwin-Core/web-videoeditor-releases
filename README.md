@@ -19,7 +19,7 @@ Solo se instala una vez. Después, el editor se actualiza solo cada vez que lo a
 
 Si quieres estar seguro de que el archivo no cambió, compara este código con el que te pase quien te dio el editor:
 
-SHA-256 de InstalarEditorDeVideo.exe: a57014da779fe776bdb322991d33174df1c25bc05f4f56d3568e3aca7287bb8b
+SHA-256 de InstalarEditorDeVideo.exe: fb8dbae7e15bc29e0e2bac3d66ce5a8af06c44886d7ded25f5fb29a82abee208
 
 ## Si el editor vuelve a una versión anterior
 
